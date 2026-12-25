@@ -1,77 +1,186 @@
 # Student Management System
 
-## Project Overview
-The Student Management System is an Angular-based frontend application designed to manage student records easily. It provides a simple and user-friendly interface for administrators to add, view, search, update, and delete student information.
+## Overview
+
+The Student Management System is a web-based application developed using Angular to simplify and organize student record management.
+
+The application provides an interactive dashboard where users can manage student information, view records, update details, and search for students efficiently.
+
+The project focuses on providing a simple, organized, and user-friendly interface for managing student data.
+
+## Table of Contents
+
+1. Project Overview
+2. Features
+3. Technologies Used
+4. Application Modules
+5. Project Structure
+6. Installation and Setup
+7. Running the Application
+8. Building the Project
+9. Data Storage
+10. Future Enhancements
+11. Contributors
 
 ## Features
-- Dashboard displaying total students and courses.
-- View all student records.
-- Add new student details.
-- Edit existing student information.
+
+### Dashboard
+- Displays the total number of students.
+- Shows course statistics.
+- Displays recently added student records.
+- Provides quick navigation to different modules.
+
+### Student Management
+- Add new student information.
+- View all registered students.
+- Edit existing student details.
 - Delete student records.
-- Search students by name, email, or course.
-- Form validation for student details.
-- Empty state message when no records are available.
-- Angular routing for page navigation.
+- Search students using name, email, or course.
+
+### Form Validation
+- Validates required fields.
+- Prevents submission of invalid student information.
+- Provides a structured student registration form.
+
+### Navigation
+- Dashboard navigation.
+- Student list navigation.
+- Add student navigation.
+- Angular routing between application modules.
 
 ## Technologies Used
-- Angular 22
-- TypeScript
-- HTML5
-- CSS3
-- Visual Studio Code
+
+| Technology | Usage |
+|---|---|
+| Angular | Frontend application development |
+| TypeScript | Application logic |
+| HTML5 | Structure of web pages |
+| CSS3 | Styling and layout |
+| Node.js | JavaScript runtime |
+| npm | Package management |
+| Git | Version control |
+| GitHub | Source code repository |
+
+## Application Modules
+
+| Module | Description |
+|---|---|
+| Dashboard | Displays student statistics and recent records |
+| Student List | Displays and manages student records |
+| Student Form | Adds and updates student information |
+| Student Service | Handles student data operations |
+| Routing | Manages navigation between components |
 
 ## Project Structure
+
 text
-src/
- └── app/
-     ├── components/
-     │   ├── dashboard/
-     │   ├── student-list/
-     │   └── student-form/
-     ├── models/
-     ├── services/
-     ├── app.routes.ts
-     ├── app.config.ts
-     ├── app.ts
-     ├── app.html
-     └── app.css
+student-management-ui/
+│
+├── public/
+│
+├── src/
+│   └── app/
+│       │
+│       ├── components/
+│       │   ├── dashboard/
+│       │   ├── student-list/
+│       │   └── student-form/
+│       │
+│       ├── services/
+│       │
+│       ├── app.ts
+│       ├── app.html
+│       ├── app.css
+│       ├── app.routes.ts
+│       └── app.config.ts
+│
+├── angular.json
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── README.md
 
 
-## Data Storage
-The application uses an in-memory array managed through an Angular service. No backend or database is required.
+## Installation and Setup
 
-*Note:* Student records reset when the application is restarted or refreshed.
+### Prerequisites
 
-## Installation and Execution
+Ensure that the following software is installed:
 
-1. Install Node.js and Angular CLI.
-2. Open the project folder in Visual Studio Code.
-3. Open the terminal.
-4. Install dependencies:
+- Node.js
+- npm
+- Angular CLI
+- Visual Studio Code
+
+### Step 1: Clone the Repository
+
+bash
+git clone https://github.com/Akshitha191/Student-management-system.git
+
+
+### Step 2: Navigate to the Project Directory
+
+bash
+cd Student-management-system
+
+
+### Step 3: Install Dependencies
 
 bash
 npm install
 
 
-5. Start the development server:
+This command installs all the dependencies required to run the Angular application.
+
+## Running the Application
+
+Start the Angular development server using:
 
 bash
 ng serve
 
 
-6. Open the browser:
+For Windows PowerShell, use:
+
+bash
+ng.cmd serve
+
+
+After the server starts successfully, open the browser and navigate to:
 
 text
-http://localhost:4200
+http://localhost:4200/
 
 
-## Build
-To create a production build, run:
+The application will automatically reload when source files are modified.
+
+## Building the Project
+
+To create a production build, execute:
 
 bash
 ng build
 
 
-## Project Type
-Frontend Development Assignment – Student Management System.
+The generated build files will be stored in the dist/ directory.
+
+## Data Storage
+
+The current application uses an Angular service with in-memory data storage to manage student records.
+
+Student information is maintained while the application is running. Since permanent database storage has not yet been implemented, records may reset after refreshing or restarting the application.
+
+## Future Enhancements
+
+- Backend API integration.
+- Database connectivity for permanent data storage.
+- User authentication and authorization.
+- Advanced search and filtering options.
+- Pagination for student records.
+- Improved data management and reporting.
+
+## Contributors
+
+*Akshitha*
+
+GitHub Profile: https://github.com/Akshitha191
