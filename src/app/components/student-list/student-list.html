@@ -1,0 +1,55 @@
+<div class="container">
+  <h2>Student List</h2>
+
+  <input
+    type="text"
+    [(ngModel)]="searchText"
+    (input)="search()"
+    placeholder="Search by name, email or course">
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Course</th>
+        <th>Age</th>
+        <th>Phone</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let student of students">
+        <td>{{ student.id }}</td>
+        <td>{{ student.name }}</td>
+        <td>{{ student.email }}</td>
+        <td>{{ student.course }}</td>
+        <td>{{ student.age }}</td>
+        <td>{{ student.phone }}</td>
+        <td>
+          <button (click)="editStudent(student)">Edit</button>
+          <button (click)="deleteStudent(student.id)">Delete</button>
+        </td>
+      </tr>
+
+      <tr *ngIf="students.length === 0">
+        <td colspan="7">No students found.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div *ngIf="selectedStudent" class="edit-form">
+    <h3>Edit Student</h3>
+
+    <input [(ngModel)]="selectedStudent.name" placeholder="Name">
+    <input [(ngModel)]="selectedStudent.email" placeholder="Email">
+    <input [(ngModel)]="selectedStudent.course" placeholder="Course">
+    <input type="number" [(ngModel)]="selectedStudent.age" placeholder="Age">
+    <input [(ngModel)]="selectedStudent.phone" placeholder="Phone">
+
+    <button (click)="saveEdit()">Save Changes</button>
+    <button (click)="cancelEdit()">Cancel</button>
+  </div>
+</div>

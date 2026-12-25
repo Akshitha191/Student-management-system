@@ -1,0 +1,60 @@
+<div class="form-container">
+  <h2>Add New Student</h2>
+
+  <form #studentForm="ngForm" (ngSubmit)="addStudent()">
+
+    <label>Student Name</label>
+    <input
+      type="text"
+      name="name"
+      [(ngModel)]="student.name"
+      required
+      minlength="3"
+      placeholder="Enter student name">
+
+    <label>Email</label>
+    <input
+      type="email"
+      name="email"
+      [(ngModel)]="student.email"
+      required
+      email
+      placeholder="Enter email">
+
+    <label>Course</label>
+    <input
+      type="text"
+      name="course"
+      [(ngModel)]="student.course"
+      required
+      placeholder="Enter course">
+
+    <label>Age</label>
+    <input
+      type="number"
+      name="age"
+      [(ngModel)]="student.age"
+      required
+      min="16"
+      max="60"
+      placeholder="Enter age">
+
+    <label>Phone Number</label>
+    <input
+      type="tel"
+      name="phone"
+      [(ngModel)]="student.phone"
+      required
+      pattern="[0-9]{10}"
+      placeholder="Enter 10-digit phone number">
+
+    <button type="submit" [disabled]="studentForm.invalid">
+      Add Student
+    </button>
+
+    <button type="button" (click)="resetForm()">
+      Clear
+    </button>
+
+  </form>
+</div>

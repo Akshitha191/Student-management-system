@@ -1,0 +1,81 @@
+<div class="dashboard">
+
+  <div class="welcome-section">
+    <div>
+      <h1>Dashboard</h1>
+      <p>Welcome back! Here's your student management overview.</p>
+    </div>
+    <span class="date-label">Student Management</span>
+  </div>
+
+  <div class="stats-container">
+
+    <div class="stat-card students-card">
+      <div class="stat-icon">👥</div>
+      <div>
+        <p>Total Students</p>
+        <h2>{{ totalStudents }}</h2>
+        <span>Registered students</span>
+      </div>
+    </div>
+
+    <div class="stat-card courses-card">
+      <div class="stat-icon">📚</div>
+      <div>
+        <p>Total Courses</p>
+        <h2>{{ totalCourses }}</h2>
+        <span>Available courses</span>
+      </div>
+    </div>
+
+    <div class="stat-card activity-card">
+      <div class="stat-icon">📊</div>
+      <div>
+        <p>Recent Records</p>
+        <h2>{{ recentStudents.length }}</h2>
+        <span>Latest student entries</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="recent-section">
+    <div class="section-heading">
+      <div>
+        <h2>Recent Students</h2>
+        <p>Recently added student records</p>
+      </div>
+    </div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Student ID</th>
+            <th>Student Name</th>
+            <th>Email Address</th>
+            <th>Course</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let student of recentStudents">
+            <td>#{{ student.id }}</td>
+            <td>{{ student.name }}</td>
+            <td>{{ student.email }}</td>
+            <td>
+              <span class="course-badge">{{ student.course }}</span>
+            </td>
+          </tr>
+
+          <tr *ngIf="recentStudents.length === 0">
+            <td colspan="4" class="empty-message">
+              No student records available.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>

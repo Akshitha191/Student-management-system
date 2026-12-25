@@ -1,0 +1,29 @@
+<div class="app-container">
+
+  <header>
+    <h1>Student Management System</h1>
+    <p>Manage your student records easily</p>
+  </header>
+
+  <nav>
+    <button routerLink="/dashboard"
+            routerLinkActive="active">
+      Dashboard
+    </button>
+
+    <button routerLink="/students"
+            routerLinkActive="active">
+      Student List
+    </button>
+
+    <button routerLink="/add-student"
+            routerLinkActive="active">
+      Add Student
+    </button>
+  </nav>
+
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+
+</div>
